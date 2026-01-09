@@ -1,0 +1,71 @@
+.App {
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.App-header {
+  padding: 5px;
+  background-color: black;
+  color: white;
+}
+
+main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Prevent double scrollbars */
+}
+
+.error {
+  color: red;
+}
+
+.controls {
+  padding: 10px;
+}
+
+.chart-container {
+  flex-grow: 1;
+  max-width: 100%;
+  overflow: auto;
+  border: 1px solid #ccc;
+}
+
+.node circle {
+  fill: #fff;
+  stroke: #3498db; /* Blue */
+  stroke-width: 3px;
+}
+
+.node text {
+  font: 12px sans-serif;
+}
+
+.link {
+  fill: none;
+  stroke: #85c1e9; /* Lighter blue */
+  stroke-width: 2px;
+}
+
+.soc-low {
+  font-weight: bold;
+  fill: red; /* Use fill for SVG text color */
+}
+
+.link-low-soc {
+  stroke: red;
+}
+.App-header h1 {
+  font-size: 1.5em;
+  margin: 0;
+}
+
+
+.summary-info p {
+  font-size: 0.9em;
+}
+
+
+
